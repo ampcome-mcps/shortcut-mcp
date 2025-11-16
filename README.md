@@ -10,6 +10,10 @@
 
 The MCP server for [Shortcut](https://shortcut.com).
 
+<a href="https://glama.ai/mcp/servers/@ampcome-mcps/shortcut-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ampcome-mcps/shortcut-mcp/badge" alt="Shortcut Server MCP server" />
+</a>
+
 <br />
 
 ## Usage
